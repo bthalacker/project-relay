@@ -62,6 +62,22 @@ gated, and no-tail cases do not offer redundant choices.
 It does not apply the treatment in Filmora or certify final rendered output.**
 Native audio Apply remains disabled in the current QC workspace.
 
+## November 22 engineering milestone
+
+A bounded blind trial used five previously unseen source episodes. Its first
+pass included 22 editorial decisions and 21 removal intervals; 17 short native
+output windows were checked against intended picture and English audio.
+Subsequent review identified accepted decisions, corrections, preferences and
+unresolved cases. This is promising evidence on unfamiliar footage, not a
+qualification of unattended editing.
+
+An experimental standalone subtitle workflow extracts and formats translated
+on-screen signs, analyzes timing and fades, and prepares ASS candidates. A
+five-episode source-only batch retained 17 signs across three files, but only one
+event matched every approved reference property. Human review remains necessary,
+especially for faint animated lettering. See the
+[November 22 milestone](docs/QA_MILESTONE_2026-11-22.md).
+
 ## November 13 engineering milestone
 
 Relay reproduced a human-approved complex transition, including picture

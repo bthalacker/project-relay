@@ -1,10 +1,31 @@
 # Development Status
 
-**Updated November 13, 2026 · Pre-alpha · No public download, open beta or production release**
+**Updated November 22, 2026 · Pre-alpha · No public download, open beta or production release**
 
 Project Relay is a development codename. The entries below describe different
 bounded demonstrations. Passing focused tests or saving a project does not
 qualify the whole application, artistic judgment or all operations in an editor.
+
+## November 22: blind footage and subtitle development
+
+A five-episode trial used previously unseen footage. The trial record lists 22
+editorial decisions, 21 removal intervals and 29,219 removed picture frames in
+the initial review snapshot.
+Seventeen short native windows were compared with intended source picture and
+English audio. Subsequent review classified 13 decisions unchanged, two as
+objective corrections, three as preference changes, two as unresolved and two
+as insufficient evidence. Saved-project reconciliation and sampled output checks
+do not constitute exhaustive audiovisual verification or final acceptance.
+
+A standalone experimental workflow discovers subtitle streams, extracts and
+filters sign events, applies formatting rules, analyzes source-picture timing
+and fades, and prepares ASS candidates. A five-episode source-only batch retained
+17 signs across three files and excluded 76 lyric events. Only one of 17 events
+matched all approved reference properties, and 20 of 34 timing boundaries matched.
+Later focused entrance analysis improved two cases but still missed practical
+targets and suggested possible regressions. Human review remains necessary.
+Encoding integration is in development, not a qualified one-click workflow.
+See the [November 22 milestone](QA_MILESTONE_2026-11-22.md).
 
 ## November 13 engineering evidence
 

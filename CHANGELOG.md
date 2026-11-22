@@ -4,6 +4,23 @@ This file summarizes broad development work. It does not claim that planned work
 
 ## 0.0.1-dev
 
+### 2026-11-22 — Blind footage and forced-subtitle development
+
+- A five-episode blind trial recorded 22 editorial decisions and 21 removal
+  intervals, with saved-project checks and 17 sampled native picture/audio
+  windows. Review classified 13 decisions unchanged, two objective corrections,
+  three preferences, two unresolved and two insufficient-evidence holds.
+- Developed a standalone local workflow for extracting and formatting signs,
+  filtering lyrics, analyzing frame timing and fades, and preparing ASS files.
+  A source-only batch retained 17 signs in three files and excluded 76 lyrics.
+- Only one of 17 generated events matched all approved reference properties;
+  20 of 34 timing boundaries matched. Later focused entrance work improved two
+  cases but missed practical targets and showed possible regressions.
+- The batch passed 45 tests; a later timing checkpoint passed 49. These are
+  distinct, potentially overlapping scopes, not a combined reliability score.
+  Human review, broader output verification and encoding integration remain open.
+  See the [November 22 report](docs/QA_MILESTONE_2026-11-22.md).
+
 ### 2026-11-13 — Human-approved composition reproduction
 
 - Reproduced two case-specific unwanted-frame corrections; saved structure and

@@ -1,6 +1,6 @@
 # Project Relay — Product and Engineering Roadmap
 
-**Pre-alpha · Development codename · Updated November 13, 2026**
+**Pre-alpha · Development codename · Updated November 22, 2026**
 
 **Vision:** Reduce repetitive video-editing work while keeping the editor in
 control of meaning, pacing and the final result.
@@ -89,6 +89,9 @@ does not establish configurable automated rendering or encoding.
 - **November 13:** approved frame corrections, audio-tail removal and a complex
   transition were reproduced with saved-state and focused native checks. See the
   [November milestone](docs/QA_MILESTONE_2026-11-13.md).
+- **November 22:** a five-episode blind trial and source-only subtitle batch
+  advanced unfamiliar-media and local subtitle processing. Both require further
+  review and qualification; see the [milestone](docs/QA_MILESTONE_2026-11-22.md).
 - **Open:** general native decoder/sampling behavior, difficult navigation,
   missing reconstruction evidence and general final-output qualification.
 
@@ -110,6 +113,9 @@ qualification score. Automated checks do not establish artistic quality.
 - **Verified backups and history:** checkpoint verification, clear restore
   choices, visible storage use and explicit optional cleanup limited to
   Relay-owned temporary data. Preserve originals and accepted projects.
+- **Forced subtitles:** improve sign/lyric classification, frame timing,
+  placement and fades on unfamiliar material; qualify reviewed ASS output and
+  separate encoding integration. The standalone workflow is experimental.
 - **A usable application:** project creation/media import, onboarding,
   configuration, accessible controls, installation and copyright-safe demos.
 - **Future editors:** DaVinci Resolve and Adobe Premiere Pro remain planned
