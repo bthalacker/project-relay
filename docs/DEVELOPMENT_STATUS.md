@@ -1,10 +1,20 @@
 # Development Status
 
-**Updated November 22, 2026 · Pre-alpha · No public download, open beta or production release**
+**Updated December 14, 2026 · Pre-alpha · No public download, open beta or production release**
 
 Project Relay is a development codename. The entries below describe different
 bounded demonstrations. Passing focused tests or saving a project does not
 qualify the whole application, artistic judgment or all operations in an editor.
+
+
+## December 14 documentation update
+
+A supervised ten-source comparison recorded two approved preview trims through the visible native-editor workflow and seven through an existing Relay transaction route. The cumulative nine-trim project independently reopened. The owner supplied editorial requirements, references, corrections and listening approval; AI assisted development analysis, automation and verification. Independent results remain separate from supervised corrections, and future independent evaluation requires untouched material.
+
+A separate two-source synthetic assembly and a 192-frame synthetic native picture comparison were recorded; the latter matched within the stated normalization. The available-fixture suite recorded 108 passing tests and a separate focused checkpoint 31; a historical private fixture was unavailable. A controlled audio interruption was absent in a related control, without establishing a general fix. Existing evidence was reused, not rerun. See the [December milestone](QA_MILESTONE_2026-12-14.md), [Engineering analytics](ENGINEERING_ANALYTICS.md) and [Project progress](PROJECT_PROGRESS.md).
+
+The December 13 evidence-bound qualification baseline distinguishes bounded independently verified, dependent, experimental, blocked and superseded scopes, with versions, dependencies, evidence and human acceptance recorded. Source synchronization, technical qualification, editorial acceptance and release authorization are separate. General customer Apply and ordinary native publication remain gated; broad native audiovisual output, repeat generalization, selective restoration, subtitle integration, independent source/project/export settings and standalone customer use need further qualification. Additional editor adapters are planned. External testing remains closed; no public release, download, availability date or measured productivity gain is announced.
+
 
 ## November 22: blind footage and subtitle development
 
@@ -120,7 +130,7 @@ were reviewed from saved results, not rerun for this documentation update.
 | --- | --- |
 | Integrated Batch QC | Preview-first review and a bounded supervised batch demonstrated; broader restoration/correction loops and long-session reliability remain unqualified. |
 | Editorial proposals | Evidence-supported proposals isolated on a disposable branch and explicitly unapproved. Structural verification cannot supply editorial approval. |
-| Learning from demonstrations | Saved observations and user-approved decisions remain separate from machine-verified facts. No general audio/artistic authorization rule was established by the latest pass. |
+| Learning from demonstrations | Saved observations and user-approved decisions remain separate from machine-verified facts. No general audio/artistic authorization rule was established by that recorded pass. |
 | Audio choices | Unresolved content, continuity, overlap and fade preferences block broader execution. Geometry, silence endpoints or similar music alone cannot choose an action. |
 | Selective correction and resume | One bounded supervised correction was captured. This does not extend selective restoration to new dependent/overlapping shapes; broader loops remain gated. |
 | Broad picture/audio QC | Full rendered audiovisual quality has not been completed or qualified. Saved-project structure alone is insufficient. |

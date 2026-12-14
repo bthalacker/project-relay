@@ -1,0 +1,27 @@
+metric_id,campaign_date,metric,value,denominator,unit,scope,source
+records_audited,2026-10-27,Historical records audited,94,,records,Historical record reconstruction audit,QA_MILESTONE_2026-10-27.md
+reconstructable,2026-10-27,Reconstructable records,59,94,records,Supported evidence only,QA_MILESTONE_2026-10-27.md
+gated,2026-10-27,Evidence-gated records,35,94,records,Missing qualified reconstruction evidence,QA_MILESTONE_2026-10-27.md
+protected_hashes,2026-10-27,Protected hashes matched,65,65,hashes,Bounded October campaign,QA_MILESTONE_2026-10-27.md
+unchanged,2026-11-22,Unchanged decisions,13,22,decisions,Five-source blind trial initial review,QA_MILESTONE_2026-11-22.md
+objective_corrections,2026-11-22,Objective corrections,2,22,decisions,Five-source blind trial initial review,QA_MILESTONE_2026-11-22.md
+preference_changes,2026-11-22,Preference changes,3,22,decisions,Five-source blind trial initial review,QA_MILESTONE_2026-11-22.md
+unresolved,2026-11-22,Unresolved decisions,2,22,decisions,Five-source blind trial initial review,QA_MILESTONE_2026-11-22.md
+insufficient_evidence,2026-11-22,Insufficient-evidence decisions,2,22,decisions,Five-source blind trial initial review,QA_MILESTONE_2026-11-22.md
+nov_sources,2026-11-22,Unseen sources,5,,videos,Five-source blind trial,QA_MILESTONE_2026-11-22.md
+removals,2026-11-22,Removal intervals,21,,intervals,Initial review snapshot,QA_MILESTONE_2026-11-22.md
+frames_removed,2026-11-22,Picture frames removed,29219,,frames,Initial review snapshot,QA_MILESTONE_2026-11-22.md
+native_windows,2026-11-22,Sampled native windows,17,,windows,Bounded output checks,QA_MILESTONE_2026-11-22.md
+oct_qc,2026-10-27,QC regression tests passed,263,,tests,Distinct campaign,QA_MILESTONE_2026-10-27.md
+oct_smoke,2026-10-27,Launcher smoke tests passed,82,,tests,Distinct campaign,QA_MILESTONE_2026-10-27.md
+nov13_tests,2026-11-13,Focused regression tests passed,117,,tests,Distinct campaign,QA_MILESTONE_2026-11-13.md
+nov22_tests,2026-11-22,Source-only batch tests passed,45,,tests,Distinct campaign,QA_MILESTONE_2026-11-22.md
+nov_timing_tests,2026-11-22,Focused timing tests passed,49,,tests,Reported in November milestone; exact run date not asserted,QA_MILESTONE_2026-11-22.md
+dec_fixture_tests,2026-12-13,Available-fixture tests passed,108,,tests,Recorded by Dec 13; historical private fixture unavailable,QA_MILESTONE_2026-12-14.md
+dec_focused_tests,2026-12-13,Focused tests passed,31,,tests,Separate checkpoint recorded by Dec 13,QA_MILESTONE_2026-12-14.md
+dec_sources,2026-12-13,Supervised development sources,10,,videos,Recorded by Dec 13; human and AI assistance,QA_MILESTONE_2026-12-14.md
+relay_trims,2026-12-13,Existing Relay transaction route,7,9,operations,Specific cumulative preview trims,QA_MILESTONE_2026-12-14.md
+native_trims,2026-12-13,Visible native-editor workflow,2,9,operations,Specific cumulative preview trims,QA_MILESTONE_2026-12-14.md
+native_frames,2026-12-13,Matching decoded picture frames,192,192,frames,Controlled synthetic case within stated normalization,QA_MILESTONE_2026-12-14.md
+subtitle_events,2026-11-22,All reference properties matched,1,17,events,Source-only subtitle trial,QA_MILESTONE_2026-11-22.md
+subtitle_timing,2026-11-22,Matching timing boundaries,20,34,boundaries,Source-only subtitle trial,QA_MILESTONE_2026-11-22.md

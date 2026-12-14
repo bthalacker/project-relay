@@ -62,6 +62,14 @@ gated, and no-tail cases do not offer redundant choices.
 It does not apply the treatment in Filmora or certify final rendered output.**
 Native audio Apply remains disabled in the current QC workspace.
 
+## December 14 documentation update
+
+A supervised ten-source comparison recorded two approved preview trims through the visible native-editor workflow and seven through an existing Relay transaction route. The cumulative nine-trim project independently reopened. The owner supplied editorial requirements, references, corrections and listening approval; AI assisted development analysis, automation and verification. Independent results remain separate from supervised corrections, and future independent evaluation requires untouched material.
+
+A separate two-source synthetic assembly and a 192-frame synthetic native picture comparison were recorded; the latter matched within the stated normalization. The available-fixture suite recorded 108 passing tests and a separate focused checkpoint 31; a historical private fixture was unavailable. A controlled audio interruption was absent in a related control, without establishing a general fix. Existing evidence was reused, not rerun. See the [December milestone](docs/QA_MILESTONE_2026-12-14.md), [Engineering analytics](docs/ENGINEERING_ANALYTICS.md) and [Project progress](docs/PROJECT_PROGRESS.md).
+
+The December 13 evidence-bound qualification baseline distinguishes bounded independently verified, dependent, experimental, blocked and superseded scopes, with versions, dependencies, evidence and human acceptance recorded. Source synchronization, technical qualification, editorial acceptance and release authorization are separate. General customer Apply and ordinary native publication remain gated; broad native audiovisual output, repeat generalization, selective restoration, subtitle integration, independent source/project/export settings and standalone customer use need further qualification. Additional editor adapters are planned. External testing remains closed; no public release, download, availability date or measured productivity gain is announced.
+
 ## November 22 engineering milestone
 
 A bounded blind trial used five previously unseen source episodes. Its first
@@ -124,7 +132,7 @@ guarantee.
   unwanted frames in focused checks. The general decoder or sampling behavior
   behind earlier discrepancies remains unresolved.
 - **Navigation is not fast-qualified:** earlier bounded single-seek checks
-  passed, but latest difficult checks took about 77–107 seconds and needed
+  passed, but the reported difficult checks took about 77–107 seconds and needed
   multiple bounded seek candidates.
 - **35 historical records remain gated** on missing qualified reconstruction
   evidence.
@@ -189,6 +197,9 @@ explains these prerequisites. Please do not upload private footage or project
 files to public issues.
 
 ## Project documentation
+
+- [Engineering analytics](docs/ENGINEERING_ANALYTICS.md)
+- [Project progress](docs/PROJECT_PROGRESS.md)
 
 - [Development status](docs/DEVELOPMENT_STATUS.md)
 - [Product experience](docs/PRODUCT_EXPERIENCE.md)

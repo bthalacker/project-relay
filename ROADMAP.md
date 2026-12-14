@@ -1,12 +1,22 @@
 # Project Relay — Product and Engineering Roadmap
 
-**Pre-alpha · Development codename · Updated November 22, 2026**
+**Pre-alpha · Development codename · Updated December 14, 2026**
 
 **Vision:** Reduce repetitive video-editing work while keeping the editor in
 control of meaning, pacing and the final result.
 
 This is a milestone roadmap, not a release schedule or an availability promise.
 Workstreams overlap. A bounded demonstration does not complete a whole phase.
+
+
+## December 14 documentation update
+
+A supervised ten-source comparison recorded two approved preview trims through the visible native-editor workflow and seven through an existing Relay transaction route. The cumulative nine-trim project independently reopened. The owner supplied editorial requirements, references, corrections and listening approval; AI assisted development analysis, automation and verification. Independent results remain separate from supervised corrections, and future independent evaluation requires untouched material.
+
+A separate two-source synthetic assembly and a 192-frame synthetic native picture comparison were recorded; the latter matched within the stated normalization. The available-fixture suite recorded 108 passing tests and a separate focused checkpoint 31; a historical private fixture was unavailable. A controlled audio interruption was absent in a related control, without establishing a general fix. Existing evidence was reused, not rerun. See the [December milestone](docs/QA_MILESTONE_2026-12-14.md), [Engineering analytics](docs/ENGINEERING_ANALYTICS.md) and [Project progress](docs/PROJECT_PROGRESS.md).
+
+The December 13 evidence-bound qualification baseline distinguishes bounded independently verified, dependent, experimental, blocked and superseded scopes, with versions, dependencies, evidence and human acceptance recorded. Source synchronization, technical qualification, editorial acceptance and release authorization are separate. General customer Apply and ordinary native publication remain gated; broad native audiovisual output, repeat generalization, selective restoration, subtitle integration, independent source/project/export settings and standalone customer use need further qualification. Additional editor adapters are planned. External testing remains closed; no public release, download, availability date or measured productivity gain is announced.
+
 
 ## Milestone map
 
@@ -82,7 +92,7 @@ does not establish configurable automated rendering or encoding.
 
 - **October 25–27:** bounded supervised QC, embedded preview-first review, audio
   simulations, searchable history and source-preview reconstruction advanced.
-  The latest audit supports 59 of 94 records and gates 35. The October 27 campaign
+  The October 27 audit supports 59 of 94 records and gates 35. The October 27 campaign
   exercised 17 GUI case workflows, eight cross-case flow types, 263 local regression
   tests, 82 separate smoke tests and six bounded native checks; 65 protected hashes
   matched. See the [scoped milestone report](docs/QA_MILESTONE_2026-10-27.md).

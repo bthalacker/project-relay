@@ -2,6 +2,16 @@
 
 This file summarizes broad development work. It does not claim that planned workflows or editor adapters are complete.
 
+
+## December 14 documentation update
+
+A supervised ten-source comparison recorded two approved preview trims through the visible native-editor workflow and seven through an existing Relay transaction route. The cumulative nine-trim project independently reopened. The owner supplied editorial requirements, references, corrections and listening approval; AI assisted development analysis, automation and verification. Independent results remain separate from supervised corrections, and future independent evaluation requires untouched material.
+
+A separate two-source synthetic assembly and a 192-frame synthetic native picture comparison were recorded; the latter matched within the stated normalization. The available-fixture suite recorded 108 passing tests and a separate focused checkpoint 31; a historical private fixture was unavailable. A controlled audio interruption was absent in a related control, without establishing a general fix. Existing evidence was reused, not rerun. See the [December milestone](docs/QA_MILESTONE_2026-12-14.md), [Engineering analytics](docs/ENGINEERING_ANALYTICS.md) and [Project progress](docs/PROJECT_PROGRESS.md).
+
+The December 13 evidence-bound qualification baseline distinguishes bounded independently verified, dependent, experimental, blocked and superseded scopes, with versions, dependencies, evidence and human acceptance recorded. Source synchronization, technical qualification, editorial acceptance and release authorization are separate. General customer Apply and ordinary native publication remain gated; broad native audiovisual output, repeat generalization, selective restoration, subtitle integration, independent source/project/export settings and standalone customer use need further qualification. Additional editor adapters are planned. External testing remains closed; no public release, download, availability date or measured productivity gain is announced.
+
+
 ## 0.0.1-dev
 
 ### 2026-11-22 — Blind footage and forced-subtitle development
@@ -76,7 +86,7 @@ This file summarizes broad development work. It does not claim that planned work
   invalidation. Earlier single-seek checks passed, but later difficult cases
   demonstrate that low-latency navigation is not qualified.
 - Source-derived preview correctness is distinct from native rendered output.
-  [Latest scoped report](docs/QA_MILESTONE_2026-10-27.md).
+  [October 27 scoped report](docs/QA_MILESTONE_2026-10-27.md).
 
 ### 2026-10-15 — Public documentation and future collaboration readiness
 
