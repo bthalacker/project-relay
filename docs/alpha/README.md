@@ -6,7 +6,7 @@
 
 ![Retrospective Alpha milestone burndown](retrospective-burndown.svg)
 
-This expanded historical view selects **21 outcomes** after the fact: ten documented foundation milestones and the unchanged eleven Alpha acceptance gates. Ten foundation milestones have recorded completion evidence within their narrow scopes; eleven release gates remain open. It is not a percentage of total product completion.
+This expanded historical view selects **21 outcomes** after the fact: ten documented foundation milestones and the unchanged eleven Alpha acceptance gates. Ten foundation milestones have recorded completion evidence within their narrow scopes; one Alpha acceptance gate has closed for supported linked repeats and ten remain open. It is not a percentage of total product completion.
 
 | Documented by | Selected milestones recorded complete | Selected outcomes not yet recorded complete |
 | --- | ---: | ---: |
@@ -15,6 +15,7 @@ This expanded historical view selects **21 outcomes** after the fact: ten docume
 | Dec 14 | 4 | 17 |
 | Dec 26 | 6 | 15 |
 | Dec 27 | 10 | 11 |
+| Dec 28 | 11 | 10 |
 
 The dates identify when the evidence is documented or reported, not necessarily when the work was performed. In particular, the December 14 report summarizes evidence through December 13. The dashed historical staircase represents accumulated documented milestones, not a daily progress measurement. December 1 is the chosen start of the retrospective ideal, not an observed backlog count or a date on which this plan was originally adopted. The ideal is a retrospective linear reference over the selected scope to February 1; it must not be interpreted as a contemporaneous schedule. Only elapsed dates appear. The official release schedule and its 11-gate denominator still begin on December 27.
 
@@ -24,19 +25,20 @@ The dates identify when the evidence is documented or reported, not necessarily 
 
 ## Current position
 
-As of December 27, 2026 (baseline):
+As of December 28, 2026:
 
 | Measure | Value |
 | --- | ---: |
-| Days to target | 36 |
+| Days to target | 35 |
 | Baseline acceptance gates | 11 |
-| Verified closed since baseline | 0 |
-| Remaining | 11 |
-| Linear ideal remaining | 11.00 |
+| Verified closed since baseline | 1 |
+| Remaining | 10 |
+| Linear ideal remaining | 10.69 |
 | Planned remaining | 11 |
-| Actual minus ideal | 0.00 |
-| Actual minus plan | 0 |
-| Schedule status | On baseline |
+| Actual minus ideal | -0.69 |
+| Actual minus plan | -1 |
+| Schedule status | Ahead of both references |
+| Required weekly closure pace | 2.00 |
 | Forecast | Insufficient observations |
 
 ![Alpha release burndown](relay-alpha-burndown.svg)
@@ -51,7 +53,7 @@ This separate official chart begins December 1, 2026 and ends at the latest veri
 | A02 | Automatic audio carry publication | Jan 4 |
 | A03 | Automatic fade publication | Jan 5 |
 | A04 | Terminal audio-only continuation | Jan 7 |
-| A05 | Second distinct edit after adoption | Jan 8 |
+| A05 | Second distinct edit after adoption | Jan 8 (closed Dec 28, supported linked repeats) |
 | A06 | Targeted audible playback QC | Jan 10 |
 | A07 | Blind customer workflow acceptance | Jan 17 |
 | A08 | Full playback qualification | Jan 22 |
@@ -66,6 +68,10 @@ The [gate register](release-gates.csv) defines the acceptance criteria and curre
 **December 27, 2026:** In a bounded disposable development fixture, the installed GUI independently applied an exact repeat with machine-generated evidence. The saved result reopened in the native editor, and contribution checks passed. A live cumulative append preserved prior contributions, added a linked picture/audio pair, reopened, and adopted the result. Bounded recovery and duplicate-operation prevention passed. Eight focused regression tests passed in the latest reported run, with no human interventions during that run. Separate customer-reviewed audio corrections were accepted in the earlier qualification material.
 
 These results do not establish general unattended editing, independent dialogue ownership, automatic carry or fade publication, repeated independent editing after adoption, terminal audio-only continuation, audible transition quality, full playback or native export acceptance. The longstanding unwanted single-frame issue remains provisionally mitigated. Held-out customer testing remains on hold.
+
+**December 28, 2026:** A05 closed within the defined supported linked-repeat scope. A separate synthetic speech fixture demonstrated two distinct independently detected and applied linked repeats, with preservation of all eight expected final contributions. The ordinary GUI's inline confirmation reopened the second saved result in 33.9 seconds, verified its identity and duration, and adopted it as the active revision. The starting disposable was opened through a guarded native workflow. Previous decisions, duplicate-operation safeguards and scoped recovery evidence remain valid. Four affected regression tests passed in the final qualification run. This does not qualify independent detached audio treatment or fully unattended arbitrary editing.
+
+Independent dialogue ownership, automatic carries, terminal tail creation and fades remain held. The full overlap check rejected incoming speech after an initially quiet interval. Subjective listening, full playback, production export and customer acceptance remain outstanding. Single-frame mitigation remains provisional and held-out testing remains closed.
 
 ## Daily updates
 
