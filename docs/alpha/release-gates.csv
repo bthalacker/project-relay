@@ -1,0 +1,12 @@
+id,acceptance_gate,planned_close,status,verified_close,acceptance_criterion,public_evidence_summary
+"A01","Independent dialogue ownership","2027-01-02","Open","","Source-derived ownership decisions pass positive and ambiguous-case checks.",""
+"A02","Automatic audio carry publication","2027-01-04","Open","","Ordinary GUI publishes and natively verifies a supported independent carry.",""
+"A03","Automatic fade publication","2027-01-05","Open","","Source-derived fades publish through the ordinary GUI; targeted output and regressions pass.",""
+"A04","Terminal audio-only continuation","2027-01-07","Open","","Independent terminal continuation preserves audio ownership, timing and native geometry.",""
+"A05","Second distinct edit after adoption","2027-01-08","Open","","A second distinct edit publishes and adopts; prior edits and recovery remain valid.",""
+"A06","Targeted audible playback QC","2027-01-10","Open","","Expected source audio and transition quality verified; subjective checks accurately recorded.",""
+"A07","Blind customer workflow acceptance","2027-01-17","Open","","Held-out customer workflow runs after required GUI gates pass; findings resolved or explicitly held.",""
+"A08","Full playback qualification","2027-01-22","Open","","Defined full playback scope passes documented acceptance checks.",""
+"A09","Native export qualification","2027-01-25","Open","","Defined export scope passes picture, audio and synchronization checks.",""
+"A10","Single-frame mitigation acceptance","2027-01-28","Open","","Documented scoped closure or explicitly approved Alpha limitation supported by evidence.",""
+"A11","Alpha release readiness sign-off","2027-02-01","Open","","Installation, handoff, limitations, regressions and release criteria reviewed and approved.",""
