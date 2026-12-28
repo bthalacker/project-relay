@@ -1,5 +1,7 @@
 # Project progress
 
+**Current Alpha tracker:** See the [February 1, 2027 conditional Alpha burndown](alpha/README.md) for the new owner-authorized release planning baseline, daily evidence-supported observations and acceptance-gate register. The December 14 work-item register below is a separate historical proposed scope; its counts must not be combined with the Alpha tracker.
+
 **December 14, 2026 · Proposed selected work-item baseline · Pending owner approval**
 
 This proposed register selects twelve explicitly defined work items from existing milestone evidence. Three have recorded outcomes that meet the stated narrow criteria; nine remain open. These counts are not an approved release scope, an effort-weighted estimate or a measure of total product completion. The owner must approve the tracking scope before it becomes the official baseline.
