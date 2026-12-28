@@ -21,7 +21,7 @@ As of December 27, 2026 (baseline):
 
 ![Alpha release burndown](relay-alpha-burndown.svg)
 
-Above the linear ideal means more remaining work than the reference pace (behind); below means ahead. The stepped milestone plan reflects proposed gate completion dates. The actual series contains only evidence-supported snapshots; it does not project progress into the future.
+The chart begins December 1, 2026 and ends at the latest verified observation. December 1–26 has no comparable observations for this acceptance-gate scope; those dates remain blank. The verified 11-gate baseline and ideal reference begin December 27. The chart displays only actual observations and the elapsed portion of the ideal line. Above the ideal means behind schedule; below means ahead. At baseline the two values coincide. Future milestone dates remain in the planning register and CSV, not on the chart. February 1 is the conditional target, not an observed outcome.
 
 ## Release acceptance inventory
 
@@ -54,7 +54,7 @@ These results do not establish general unattended editing, independent dialogue 
 - [Chart generator](render_burndown.py)
 - [Historical project progress](../PROJECT_PROGRESS.md)
 
-Record verified gate closure or reopening against its acceptance criterion; never close a gate solely because its planned date passed. Preserve previous dated observations, and record scope changes separately from closures. A day without a verified update stays blank in the actual column, rather than implying a confirmed unchanged count. Keep future observations blank. Regenerate the SVG from the CSV after each evidence-supported update.
+Record verified gate closure or reopening against its acceptance criterion; never close a gate solely because its planned date passed. Preserve previous dated observations, and record scope changes separately from closures. A day without a verified update stays blank in the actual column, rather than implying a confirmed unchanged count. Keep future observations and unverified historical observations blank. Do not backdate the approved planning baseline. Regenerate the SVG from the CSV after each evidence-supported update, displaying only December 1 through the latest verified observation. Do not display future dates, future ideal segments, milestone steps or forecasts on the public chart. Do not connect actual observations across missing dates.
 
 For a verified date, schedule variance = actual remaining minus ideal remaining; a positive value means behind the linear reference. Also report variance against the stepped milestone plan. Estimate completion only when sufficient comparable observations exist, and label any extrapolation as uncertain.
 
