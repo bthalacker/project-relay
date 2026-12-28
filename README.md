@@ -203,8 +203,7 @@ No partnership, pilot commitment or endorsement is being announced.
 Before accepting outside media, Relay needs a defined supported workflow,
 permission and privacy arrangements, isolated testing, verified recovery and
 a feedback process. The [external-testing readiness plan](docs/EXTERNAL_TESTING.md)
-explains these prerequisites. Please do not upload private footage or project
-files to public issues.
+explains these prerequisites. External testing is not currently open, and we are not accepting footage or project files for testing.
 
 ## Project documentation
 
