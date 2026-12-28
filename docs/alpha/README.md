@@ -2,6 +2,26 @@
 
 **Working target: February 1, 2027.** This is a conditional planning target, not an announced public availability date. Project Relay remains pre-alpha; external testing and downloads are closed.
 
+## December development history
+
+![Retrospective Alpha milestone burndown](retrospective-burndown.svg)
+
+This expanded historical view selects **21 outcomes** after the fact: ten documented foundation milestones and the unchanged eleven Alpha acceptance gates. Ten foundation milestones have recorded completion evidence within their narrow scopes; eleven release gates remain open. It is not a percentage of total product completion.
+
+| Documented by | Selected milestones recorded complete | Selected outcomes not yet recorded complete |
+| --- | ---: | ---: |
+| Dec 1–12 | No comparable dated observations | Unknown |
+| Dec 13 | 1 | 20 |
+| Dec 14 | 4 | 17 |
+| Dec 26 | 6 | 15 |
+| Dec 27 | 10 | 11 |
+
+The dates identify when the evidence is documented or reported, not necessarily when the work was performed. In particular, the December 14 report summarizes evidence through December 13. The dashed historical staircase represents accumulated documented milestones, not a daily progress measurement. December 1 is the chosen start of the retrospective ideal, not an observed backlog count or a date on which this plan was originally adopted. The ideal is a retrospective linear reference over the selected scope to February 1; it must not be interpreted as a contemporaneous schedule. Only elapsed dates appear. The official release schedule and its 11-gate denominator still begin on December 27.
+
+[Historical milestone register](retrospective-milestones.csv) · [December 14 public evidence report](../QA_MILESTONE_2026-12-14.md) · [Retrospective chart generator](render_retrospective.py)
+
+## Official Alpha release tracker
+
 ## Current position
 
 As of December 27, 2026 (baseline):
@@ -21,7 +41,7 @@ As of December 27, 2026 (baseline):
 
 ![Alpha release burndown](relay-alpha-burndown.svg)
 
-The chart begins December 1, 2026 and ends at the latest verified observation. December 1–26 has no comparable observations for this acceptance-gate scope; those dates remain blank. The verified 11-gate baseline and ideal reference begin December 27. The chart displays only actual observations and the elapsed portion of the ideal line. Above the ideal means behind schedule; below means ahead. At baseline the two values coincide. Future milestone dates remain in the planning register and CSV, not on the chart. February 1 is the conditional target, not an observed outcome.
+This separate official chart begins December 1, 2026 and ends at the latest verified observation. December 1–26 has no comparable observations for the original 11-gate scope; those dates remain blank here. The historical chart above records selected foundation milestones separately. The verified 11-gate baseline and ideal reference begin December 27. The chart displays only actual observations and the elapsed portion of the ideal line. Above the ideal means behind schedule; below means ahead. At baseline the two values coincide. Future milestone dates remain in the planning register and CSV, not on the chart. February 1 is the conditional target, not an observed outcome.
 
 ## Release acceptance inventory
 
@@ -54,7 +74,7 @@ These results do not establish general unattended editing, independent dialogue 
 - [Chart generator](render_burndown.py)
 - [Historical project progress](../PROJECT_PROGRESS.md)
 
-Record verified gate closure or reopening against its acceptance criterion; never close a gate solely because its planned date passed. Preserve previous dated observations, and record scope changes separately from closures. A day without a verified update stays blank in the actual column, rather than implying a confirmed unchanged count. Keep future observations and unverified historical observations blank. Do not backdate the approved planning baseline. Regenerate the SVG from the CSV after each evidence-supported update, displaying only December 1 through the latest verified observation. Do not display future dates, future ideal segments, milestone steps or forecasts on the public chart. Do not connect actual observations across missing dates.
+Record verified gate closure or reopening against its acceptance criterion; never close a gate solely because its planned date passed. Preserve previous dated observations, and record scope changes separately from closures. A day without a verified update stays blank in the actual column, rather than implying a confirmed unchanged count. Keep future observations and unverified historical observations blank. Do not backdate the approved planning baseline. Regenerate the SVG from the CSV after each evidence-supported update, displaying only December 1 through the latest verified observation. Do not display future dates, future ideal segments, milestone steps or forecasts on the public chart. Do not connect actual observations across missing dates. Regenerate the retrospective chart from its historical register and the same official actual observations after each update; do not alter the retrospective scope or documented dates without new evidence and an explicit recorded correction. The official schedule variance remains based on the December 27 baseline.
 
 For a verified date, schedule variance = actual remaining minus ideal remaining; a positive value means behind the linear reference. Also report variance against the stepped milestone plan. Estimate completion only when sufficient comparable observations exist, and label any extrapolation as uncertain.
 
