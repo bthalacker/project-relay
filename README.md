@@ -19,7 +19,9 @@ or a trademark claim.
 
 [View the live Alpha burndown, acceptance gates and daily progress](docs/alpha/README.md).
 
-![Alpha release burndown](docs/alpha/relay-alpha-burndown.svg)
+![Alpha milestone history and release burndown](docs/alpha/retrospective-burndown.svg)
+
+The December history is reconstructed from dated milestone evidence. The official 11-gate release tracker begins December 27; no future actual progress is plotted.
 
 ## The problem
 
