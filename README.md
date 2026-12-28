@@ -13,6 +13,14 @@ to edit.
 Project Relay is a development codename, not the final commercial product name
 or a trademark claim.
 
+## Alpha progress tracker
+
+**Working Alpha target: February 1, 2027, subject to acceptance.** This is a conditional planning target, not an announcement of public availability. External testing remains closed.
+
+[View the live Alpha burndown, acceptance gates and daily progress](docs/alpha/README.md).
+
+![Alpha release burndown](docs/alpha/relay-alpha-burndown.svg)
+
 ## The problem
 
 Recorded classes, tutorials and other long videos can take considerable effort
