@@ -73,6 +73,8 @@ These results do not establish general unattended editing, independent dialogue 
 
 Independent dialogue ownership, automatic carries, terminal tail creation and fades remain held. The full overlap check rejected incoming speech after an initially quiet interval. Subjective listening, full playback, production export and customer acceptance remain outstanding. Single-frame mitigation remains provisional and held-out testing remains closed.
 
+**December 28, 2026, subsequent development checkpoint:** Source-end audio boundary handling was corrected and complete terminal audio retention was verified in an isolated fixture. Standalone terminal edit planning passed, but native publication, adoption and recovery for that operation remain unqualified. All four existing scoped publication receipts remain valid. A local exploratory speech-alignment prototype failed editorial accuracy requirements; no independent dialogue ownership was established. The proposed pretrained model was not evaluated. The two latest runs reported 16 passing focused test executions in total. A05 remains closed for supported linked repeats; ten release gates remain open. The next step is an explicitly isolated native terminal qualification. Ordinary publication of this new operation and external testing remain blocked.
+
 ## Daily updates
 
 - [Daily burndown data](relay-alpha-burndown.csv)
