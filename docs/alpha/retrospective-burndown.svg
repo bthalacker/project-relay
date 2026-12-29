@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="590" viewBox="0 0 1080 590" role="img" aria-label="Project Relay historical and current milestone burndown">
 <title>Project Relay | Alpha milestone burndown</title>
-<desc>Retrospective documented historical milestones, followed by verified release-gate observations. Elapsed dates only through 2026-12-28; no future progress is plotted.</desc>
+<desc>Retrospective documented historical milestones, followed by verified release-gate observations. Elapsed dates only through 2026-12-29; no future progress is plotted.</desc>
 <rect width="100%" height="100%" fill="#fff"/>
 <g font-family="system-ui,sans-serif" fill="#172a39">
 <text x="30.0" y="35.0" font-size="24" font-weight="700">Project Relay | Alpha milestone burndown</text>
-<text x="30.0" y="62.0" font-size="14" fill="#53616e">Dec 1, 2026 to Dec 28, 2026 | Conditional target: Feb 1, 2027</text>
+<text x="30.0" y="62.0" font-size="14" fill="#53616e">Dec 1, 2026 to Dec 29, 2026 | Conditional target: Feb 1, 2027</text>
 <text x="30.0" y="82.0" font-size="13" fill="#53616e">Retrospective selected scope: 10 documented foundation milestones + 11 release gates</text>
 <line x1="84.0" y1="480.0" x2="1002.0" y2="480.0" stroke="#e0e6eb" stroke-width="1"/>
 <text x="71.0" y="484.0" font-size="12" text-anchor="end">0</text>
@@ -23,22 +23,24 @@
 <line x1="84.0" y1="110.0" x2="1002.0" y2="110.0" stroke="#e0e6eb" stroke-width="1"/>
 <text x="71.0" y="114.0" font-size="12" text-anchor="end">21</text>
 <text x="84.0" y="503.0" font-size="12" text-anchor="middle">Dec 1</text>
-<text x="322.0" y="503.0" font-size="12" text-anchor="middle">Dec 8</text>
-<text x="560.0" y="503.0" font-size="12" text-anchor="middle">Dec 15</text>
-<text x="798.0" y="503.0" font-size="12" text-anchor="middle">Dec 22</text>
-<text x="1002.0" y="503.0" font-size="12" text-anchor="middle">Dec 28</text>
+<text x="313.5" y="503.0" font-size="12" text-anchor="middle">Dec 8</text>
+<text x="543.0" y="503.0" font-size="12" text-anchor="middle">Dec 15</text>
+<text x="772.5" y="503.0" font-size="12" text-anchor="middle">Dec 22</text>
+<text x="1002.0" y="503.0" font-size="12" text-anchor="middle">Dec 29</text>
 <text x="20.0" y="295.0" font-size="13" text-anchor="middle" transform="rotate(-90 20 295)">Selected outcomes remaining</text>
-<line x1="84.0" y1="110.0" x2="1002.0" y2="271.1" stroke="#687783" stroke-width="2.5" stroke-dasharray="7 5"/>
-<line x1="968.0" y1="110.0" x2="968.0" y2="480.0" stroke="#9aa8b3" stroke-width="1" stroke-dasharray="3 4"/>
-<text x="960.0" y="127.0" font-size="12" text-anchor="end" fill="#53616e">Official baseline: Dec 27</text>
-<text x="288.0" y="287.6" font-size="13" text-anchor="middle" fill="#53616e">No dated observations</text>
-<path d="M492.0 127.6 H526.0 V180.5 H934.0 V215.7 H968.0 V286.2" fill="none" stroke="#23659a" stroke-width="2.5" stroke-dasharray="4 3"/>
-<circle cx="492.0" cy="127.6" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
-<circle cx="526.0" cy="180.5" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
-<circle cx="934.0" cy="215.7" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
-<circle cx="968.0" cy="286.2" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
-<line x1="968.0" y1="286.2" x2="1002.0" y2="303.8" stroke="#15803d" stroke-width="3"/>
-<circle cx="968.0" cy="286.2" r="5" fill="#15803d" stroke="#fff" stroke-width="1.5"/>
+<line x1="84.0" y1="110.0" x2="1002.0" y2="277.1" stroke="#687783" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="936.4" y1="110.0" x2="936.4" y2="480.0" stroke="#9aa8b3" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="928.4" y="127.0" font-size="12" text-anchor="end" fill="#53616e">Official baseline: Dec 27</text>
+<text x="280.7" y="287.6" font-size="13" text-anchor="middle" fill="#53616e">No dated observations</text>
+<path d="M477.4 127.6 H510.2 V180.5 H903.6 V215.7 H936.4 V286.2" fill="none" stroke="#23659a" stroke-width="2.5" stroke-dasharray="4 3"/>
+<circle cx="477.4" cy="127.6" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
+<circle cx="510.2" cy="180.5" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
+<circle cx="903.6" cy="215.7" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
+<circle cx="936.4" cy="286.2" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
+<line x1="936.4" y1="286.2" x2="969.2" y2="303.8" stroke="#15803d" stroke-width="3"/>
+<line x1="969.2" y1="303.8" x2="1002.0" y2="303.8" stroke="#15803d" stroke-width="3"/>
+<circle cx="936.4" cy="286.2" r="5" fill="#15803d" stroke="#fff" stroke-width="1.5"/>
+<circle cx="969.2" cy="303.8" r="5" fill="#15803d" stroke="#fff" stroke-width="1.5"/>
 <circle cx="1002.0" cy="303.8" r="5" fill="#15803d" stroke="#fff" stroke-width="1.5"/>
 <text x="993.0" y="323.8" font-size="13" fill="#166534" text-anchor="end">Verified remaining: 10</text>
 <line x1="84.0" y1="535.0" x2="114.0" y2="535.0" stroke="#687783" stroke-width="3" stroke-dasharray="5 4"/>
