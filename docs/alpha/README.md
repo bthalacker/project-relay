@@ -16,6 +16,7 @@ This expanded historical view selects **21 outcomes** after the fact: ten docume
 | Dec 26 | 6 | 15 |
 | Dec 27 | 10 | 11 |
 | Dec 28 | 11 | 10 |
+| Dec 29 | 11 | 10 |
 
 The dates identify when the evidence is documented or reported, not necessarily when the work was performed. In particular, the December 14 report summarizes evidence through December 13. The dashed historical staircase represents accumulated documented milestones, not a daily progress measurement. December 1 is the chosen start of the retrospective ideal, not an observed backlog count or a date on which this plan was originally adopted. The ideal is a retrospective linear reference over the selected scope to February 1; it must not be interpreted as a contemporaneous schedule. Only elapsed dates appear. The official release schedule and its 11-gate denominator still begin on December 27.
 
@@ -25,20 +26,20 @@ The dates identify when the evidence is documented or reported, not necessarily 
 
 ## Current position
 
-As of December 28, 2026:
+As of December 29, 2026:
 
 | Measure | Value |
 | --- | ---: |
-| Days to target | 35 |
+| Days to target | 34 |
 | Baseline acceptance gates | 11 |
 | Verified closed since baseline | 1 |
 | Remaining | 10 |
-| Linear ideal remaining | 10.69 |
+| Linear ideal remaining | 10.39 |
 | Planned remaining | 11 |
-| Actual minus ideal | -0.69 |
+| Actual minus ideal | -0.39 |
 | Actual minus plan | -1 |
 | Schedule status | Ahead of both references |
-| Required weekly closure pace | 2.00 |
+| Required weekly closure pace | 2.06 |
 | Forecast | Insufficient observations |
 
 ![Alpha release burndown](relay-alpha-burndown.svg)
@@ -74,6 +75,8 @@ These results do not establish general unattended editing, independent dialogue 
 Independent dialogue ownership, automatic carries, terminal tail creation and fades remain held. The full overlap check rejected incoming speech after an initially quiet interval. Subjective listening, full playback, production export and customer acceptance remain outstanding. Single-frame mitigation remains provisional and held-out testing remains closed.
 
 **December 28, 2026, subsequent development checkpoint:** Source-end audio boundary handling was corrected and complete terminal audio retention was verified in an isolated fixture. Standalone terminal edit planning passed, but native publication, adoption and recovery for that operation remain unqualified. All four existing scoped publication receipts remain valid. A local exploratory speech-alignment prototype failed editorial accuracy requirements; no independent dialogue ownership was established. The proposed pretrained model was not evaluated. The two latest runs reported 16 passing focused test executions in total. A05 remains closed for supported linked repeats; ten release gates remain open. The next step is an explicitly isolated native terminal qualification. Ordinary publication of this new operation and external testing remain blocked.
+
+**December 29, 2026:** An isolated, expressly authorized native edit successfully removed redundant terminal picture while preserving the complete corresponding audio interval and unchanged overall project duration. Native save, independent reopen, adoption, bounded recovery and duplicate-operation rejection passed for that fixture. A separate reusable decision review passed preflight; ordinary publication is not qualified. A subsequent continuation control verified the incoming source, retained prior contributions and checked the complete overlap, but stopped before dispatch because a native acquisition prerequisite was unavailable. A correction is awaiting a native retry. The two reported development runs passed 37 focused test executions in total; all four existing scoped publication receipts remain valid. A02 and A04 advanced but remain open. A05 remains the only closed release gate. Independent dialogue ownership, general automatic carries and fades, subjective listening, full playback, production export and held-out customer acceptance remain outstanding. External testing remains closed.
 
 ## Daily updates
 
