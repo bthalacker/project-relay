@@ -86,6 +86,8 @@ Independent dialogue ownership, automatic carries, terminal tail creation and fa
 
 **December 29, 2026, workflow clarification checkpoint:** A disposable terminal edit and its native adoption were independently reconciled against saved project evidence. Complete selected audio retention and expected native geometry passed. The customer-facing status now identifies the adopted result and the next permitted operation; an intermediate timeline position is no longer presented as the project duration. Five focused checks passed and all five scoped publication receipts remain valid. Subsequent continuation passed preflight, but unassisted execution remains pending. A02 and A04 remain open, A05 remains closed within its supported scope, and no additional release gate closed. Playback review, production export and formal customer acceptance remain outstanding. External release testing remains closed.
 
+**December 29, 2026, continuation review checkpoint:** A separate disposable continuation reached the saved intermediate state. Engineering review confirmed preservation of all seven contributions and complete selected outgoing audio coverage, with verified silence throughout the incoming overlap. The intended picture join remains pending, and fresh native safety verification is required before correction. No additional release gate closed. A04 and A02 remain open; A05 remains closed within its supported scope. Unassisted completion, playback review, production export and formal customer acceptance remain outstanding. External release testing remains closed.
+
 ## Daily updates
 
 - [Daily burndown data](relay-alpha-burndown.csv)
