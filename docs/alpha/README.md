@@ -17,6 +17,7 @@ This expanded historical view selects **21 outcomes** after the fact: ten docume
 | Dec 27 | 10 | 11 |
 | Dec 28 | 11 | 10 |
 | Dec 29 | 11 | 10 |
+| Dec 30 | 11 | 10 |
 
 The dates identify when the evidence is documented or reported, not necessarily when the work was performed. In particular, the December 14 report summarizes evidence through December 13. The dashed historical staircase represents accumulated documented milestones, not a daily progress measurement. December 1 is the chosen start of the retrospective ideal, not an observed backlog count or a date on which this plan was originally adopted. The ideal is a retrospective linear reference over the selected scope to February 1; it must not be interpreted as a contemporaneous schedule. Only elapsed dates appear. The official release schedule and its 11-gate denominator still begin on December 27.
 
@@ -26,20 +27,20 @@ The dates identify when the evidence is documented or reported, not necessarily 
 
 ## Current position
 
-As of December 29, 2026:
+As of December 30, 2026:
 
 | Measure | Value |
 | --- | ---: |
-| Days to target | 34 |
+| Days to target | 33 |
 | Baseline acceptance gates | 11 |
 | Verified closed since baseline | 1 |
 | Remaining | 10 |
-| Linear ideal remaining | 10.39 |
+| Linear ideal remaining | 10.08 |
 | Planned remaining | 11 |
-| Actual minus ideal | -0.39 |
+| Actual minus ideal | -0.08 |
 | Actual minus plan | -1 |
 | Schedule status | Ahead of both references |
-| Required weekly closure pace | 2.06 |
+| Required weekly closure pace | 2.12 |
 | Forecast | Insufficient observations |
 
 ![Alpha release burndown](relay-alpha-burndown.svg)
@@ -87,6 +88,8 @@ Independent dialogue ownership, automatic carries, terminal tail creation and fa
 **December 29, 2026, workflow clarification checkpoint:** A disposable terminal edit and its native adoption were independently reconciled against saved project evidence. Complete selected audio retention and expected native geometry passed. The customer-facing status now identifies the adopted result and the next permitted operation; an intermediate timeline position is no longer presented as the project duration. Five focused checks passed and all five scoped publication receipts remain valid. Subsequent continuation passed preflight, but unassisted execution remains pending. A02 and A04 remain open, A05 remains closed within its supported scope, and no additional release gate closed. Playback review, production export and formal customer acceptance remain outstanding. External release testing remains closed.
 
 **December 29, 2026, continuation review checkpoint:** A separate disposable continuation reached the saved intermediate state. Engineering review confirmed preservation of all seven contributions and complete selected outgoing audio coverage, with verified silence throughout the incoming overlap. The intended picture join remains pending, and fresh native safety verification is required before correction. No additional release gate closed. A04 and A02 remain open; A05 remains closed within its supported scope. Unassisted completion, playback review, production export and formal customer acceptance remain outstanding. External release testing remains closed.
+
+**December 30, 2026:** A supervised disposable continuation passed native reopening and adoption. All seven contributions, complete selected outgoing audio, incoming picture and audio coverage, and source-relative timing were preserved. Duplicate-operation safeguards passed. Three focused checks passed and all five scoped receipts remain valid. Independent operator execution could not be established from the available records; a distinct disposable exercise was prepared. A04 and A02 remain open, A05 remains closed within its supported linked-repeat scope, and ten gates remain open. Subjective listening, full playback, production export and formal customer acceptance remain outstanding. External testing remains closed.
 
 ## Daily updates
 
