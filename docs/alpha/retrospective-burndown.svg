@@ -1,55 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="590" viewBox="0 0 1080 590" role="img" aria-label="Project Relay Alpha milestone burndown">
-<title>Project Relay | Alpha milestone burndown</title>
-<desc>Elapsed dates through December 30, 2026. No future progress is plotted.</desc>
-<rect width="100%" height="100%" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="590" viewBox="0 0 1080 590" role="img" aria-label="Retrospective and current Alpha milestone burndown">
+<title>Project Relay | Retrospective Alpha milestone burndown</title>
+<desc>Selected scope reconstructed after the fact. Historical points use documentation dates; no actual observation is invented at December 1. The official release baseline begins December 27. Future dates are not plotted.</desc>
+<rect width="100%" height="100%" fill="white"/>
 <g font-family="system-ui,sans-serif" fill="#172a39">
-<text x="30" y="35" font-size="24" font-weight="700">Project Relay | Alpha milestone burndown</text>
-<text x="30" y="62" font-size="14" fill="#53616e">Dec 1, 2026 to Dec 30, 2026 | Conditional target: Feb 1, 2027</text>
-<text x="30.0" y="82.0" font-size="13" text-anchor="start" fill="#172a39">Retrospective selected scope: 10 documented foundation milestones + 11 release gates</text>
-<line x1="84.0" y1="480.0" x2="1002.0" y2="480.0" stroke="#e0e6eb" stroke-width="1"/>
-<text x="71.0" y="484.0" font-size="12" text-anchor="end" fill="#172a39">0</text>
-<line x1="84.0" y1="427.1" x2="1002.0" y2="427.1" stroke="#e0e6eb" stroke-width="1"/>
-<text x="71.0" y="431.1" font-size="12" text-anchor="end" fill="#172a39">3</text>
-<line x1="84.0" y1="374.3" x2="1002.0" y2="374.3" stroke="#e0e6eb" stroke-width="1"/>
-<text x="71.0" y="378.3" font-size="12" text-anchor="end" fill="#172a39">6</text>
-<line x1="84.0" y1="321.4" x2="1002.0" y2="321.4" stroke="#e0e6eb" stroke-width="1"/>
-<text x="71.0" y="325.4" font-size="12" text-anchor="end" fill="#172a39">9</text>
-<line x1="84.0" y1="268.6" x2="1002.0" y2="268.6" stroke="#e0e6eb" stroke-width="1"/>
-<text x="71.0" y="272.6" font-size="12" text-anchor="end" fill="#172a39">12</text>
-<line x1="84.0" y1="215.7" x2="1002.0" y2="215.7" stroke="#e0e6eb" stroke-width="1"/>
-<text x="71.0" y="219.7" font-size="12" text-anchor="end" fill="#172a39">15</text>
-<line x1="84.0" y1="162.9" x2="1002.0" y2="162.9" stroke="#e0e6eb" stroke-width="1"/>
-<text x="71.0" y="166.9" font-size="12" text-anchor="end" fill="#172a39">18</text>
-<line x1="84.0" y1="110.0" x2="1002.0" y2="110.0" stroke="#e0e6eb" stroke-width="1"/>
-<text x="71.0" y="114.0" font-size="12" text-anchor="end" fill="#172a39">21</text>
-<text x="84.0" y="503.0" font-size="12" text-anchor="middle" fill="#172a39">Dec 1</text>
-<text x="305.6" y="503.0" font-size="12" text-anchor="middle" fill="#172a39">Dec 8</text>
-<text x="527.2" y="503.0" font-size="12" text-anchor="middle" fill="#172a39">Dec 15</text>
-<text x="748.8" y="503.0" font-size="12" text-anchor="middle" fill="#172a39">Dec 22</text>
-<text x="1002.0" y="503.0" font-size="12" text-anchor="middle" fill="#172a39">Dec 30</text>
-<text x="20" y="295" font-size="13" text-anchor="middle" transform="rotate(-90 20 295)">Selected outcomes remaining</text>
-<line x1="84.0" y1="110.0" x2="1002.0" y2="283.1" stroke="#687783" stroke-width="2.5" stroke-dasharray="7 5"/>
-<line x1="907.0" y1="110.0" x2="907.0" y2="480.0" stroke="#9aa8b3" stroke-width="1" stroke-dasharray="3 4"/>
-<text x="899.0" y="127.0" font-size="12" text-anchor="end" fill="#53616e">Official baseline: Dec 27</text>
-<text x="273.9" y="287.6" font-size="13" text-anchor="middle" fill="#53616e">No dated observations</text>
-<path d="M463.9 127.6 H495.5 V180.5 H875.4 V215.7 H907.0 V286.2" fill="none" stroke="#23659a" stroke-width="2.5" stroke-dasharray="4 3"/>
-<circle cx="463.9" cy="127.6" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
-<circle cx="495.5" cy="180.5" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
-<circle cx="875.4" cy="215.7" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
-<circle cx="907.0" cy="286.2" r="5" fill="#23659a" stroke="#fff" stroke-width="1.5"/>
-<line x1="907.0" y1="286.2" x2="938.7" y2="303.8" stroke="#15803d" stroke-width="3"/>
-<line x1="938.7" y1="303.8" x2="970.3" y2="303.8" stroke="#15803d" stroke-width="3"/>
-<line x1="970.3" y1="303.8" x2="1002.0" y2="303.8" stroke="#15803d" stroke-width="3"/>
-<circle cx="907.0" cy="286.2" r="5" fill="#15803d" stroke="#fff" stroke-width="1.5"/>
-<circle cx="938.7" cy="303.8" r="5" fill="#15803d" stroke="#fff" stroke-width="1.5"/>
-<circle cx="970.3" cy="303.8" r="5" fill="#15803d" stroke="#fff" stroke-width="1.5"/>
-<circle cx="1002.0" cy="303.8" r="5" fill="#15803d" stroke="#fff" stroke-width="1.5"/>
-<text x="993.0" y="323.8" font-size="13" text-anchor="end" fill="#166534">Verified remaining: 10</text>
-<line x1="84.0" y1="535.0" x2="114.0" y2="535.0" stroke="#687783" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="124.0" y="539.0" font-size="13" text-anchor="start" fill="#172a39">Retrospective ideal</text>
-<line x1="375.0" y1="535.0" x2="405.0" y2="535.0" stroke="#23659a" stroke-width="3" stroke-dasharray="5 4"/>
-<text x="415.0" y="539.0" font-size="13" text-anchor="start" fill="#172a39">Documented milestones</text>
-<line x1="700.0" y1="535.0" x2="730.0" y2="535.0" stroke="#15803d" stroke-width="3"/>
-<text x="740.0" y="539.0" font-size="13" text-anchor="start" fill="#172a39">Verified release gates</text>
-<text x="84.0" y="566.0" font-size="12" text-anchor="start" fill="#53616e">Historical counts use documented-by dates, not daily observations. The ideal was calculated retrospectively.</text>
+<text x="30" y="34" font-size="24" font-weight="700">Project Relay | Alpha milestone burndown</text>
+<text x="30" y="60" font-size="14">Dec 1, 2026 to Dec 31, 2026 | Conditional target: Feb 1, 2027</text>
+<text x="30" y="81" font-size="13" fill="#53616e">Retrospective selected scope: 10 documented foundation milestones + 11 release gates</text>
+<line x1="84" y1="480.0" x2="1002" y2="480.0" stroke="#e0e6eb"/>
+<text x="72" y="484.0" font-size="12" text-anchor="end">0</text>
+<line x1="84" y1="427.1" x2="1002" y2="427.1" stroke="#e0e6eb"/>
+<text x="72" y="431.1" font-size="12" text-anchor="end">3</text>
+<line x1="84" y1="374.3" x2="1002" y2="374.3" stroke="#e0e6eb"/>
+<text x="72" y="378.3" font-size="12" text-anchor="end">6</text>
+<line x1="84" y1="321.4" x2="1002" y2="321.4" stroke="#e0e6eb"/>
+<text x="72" y="325.4" font-size="12" text-anchor="end">9</text>
+<line x1="84" y1="268.6" x2="1002" y2="268.6" stroke="#e0e6eb"/>
+<text x="72" y="272.6" font-size="12" text-anchor="end">12</text>
+<line x1="84" y1="215.7" x2="1002" y2="215.7" stroke="#e0e6eb"/>
+<text x="72" y="219.7" font-size="12" text-anchor="end">15</text>
+<line x1="84" y1="162.9" x2="1002" y2="162.9" stroke="#e0e6eb"/>
+<text x="72" y="166.9" font-size="12" text-anchor="end">18</text>
+<line x1="84" y1="110.0" x2="1002" y2="110.0" stroke="#e0e6eb"/>
+<text x="72" y="114.0" font-size="12" text-anchor="end">21</text>
+<text x="20" y="295.0" font-size="13" text-anchor="middle" transform="rotate(-90 20 295.0)">Selected outcomes remaining</text>
+<text x="84.0" y="503" font-size="12" text-anchor="middle">Dec 01</text>
+<text x="298.2" y="503" font-size="12" text-anchor="middle">Dec 08</text>
+<text x="512.4" y="503" font-size="12" text-anchor="middle">Dec 15</text>
+<text x="726.6" y="503" font-size="12" text-anchor="middle">Dec 22</text>
+<text x="1002.0" y="503" font-size="12" text-anchor="middle">Dec 31</text>
+<line x1="84.0" y1="110.0" x2="1002.0" y2="289.0" stroke="#687783" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="879.6" y1="110" x2="879.6" y2="480" stroke="#9aa8b3" stroke-dasharray="3 4"/>
+<text x="871.6" y="127" font-size="12" text-anchor="end" fill="#53616e">Official baseline: Dec 27</text>
+<text x="267.6" y="287.6" font-size="13" text-anchor="middle" fill="#53616e">No dated observations</text>
+<path d="M451.2 127.6 H481.8 V180.5 H849.0 V215.7 H879.6 V286.2" fill="none" stroke="#23659a" stroke-width="2.5" stroke-dasharray="4 3"/>
+<circle cx="451.2" cy="127.6" r="5" fill="#23659a" stroke="white" stroke-width="1"/>
+<circle cx="481.8" cy="180.5" r="5" fill="#23659a" stroke="white" stroke-width="1"/>
+<circle cx="849.0" cy="215.7" r="5" fill="#23659a" stroke="white" stroke-width="1"/>
+<circle cx="879.6" cy="286.2" r="5" fill="#23659a" stroke="white" stroke-width="1"/>
+<line x1="879.6" y1="286.2" x2="910.2" y2="303.8" stroke="#15803d" stroke-width="3"/>
+<line x1="910.2" y1="303.8" x2="940.8" y2="303.8" stroke="#15803d" stroke-width="3"/>
+<line x1="940.8" y1="303.8" x2="971.4" y2="303.8" stroke="#15803d" stroke-width="3"/>
+<line x1="971.4" y1="303.8" x2="1002.0" y2="303.8" stroke="#15803d" stroke-width="3"/>
+<circle cx="879.6" cy="286.2" r="5" fill="#15803d" stroke="white" stroke-width="1"/>
+<circle cx="910.2" cy="303.8" r="5" fill="#15803d" stroke="white" stroke-width="1"/>
+<circle cx="940.8" cy="303.8" r="5" fill="#15803d" stroke="white" stroke-width="1"/>
+<circle cx="971.4" cy="303.8" r="5" fill="#15803d" stroke="white" stroke-width="1"/>
+<circle cx="1002.0" cy="303.8" r="5" fill="#15803d" stroke="white" stroke-width="1"/>
+<text x="993.0" y="323.8" text-anchor="end" font-size="13" fill="#166534">Verified remaining: 10</text>
+<line x1="84" y1="535" x2="114" y2="535" stroke="#687783" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="124" y="539" font-size="13">Retrospective ideal</text>
+<line x1="375" y1="535" x2="405" y2="535" stroke="#23659a" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="415" y="539" font-size="13">Documented milestones</text>
+<line x1="700" y1="535" x2="730" y2="535" stroke="#15803d" stroke-width="3"/>
+<text x="740" y="539" font-size="13">Verified release gates</text>
+<text x="84" y="566" font-size="12" fill="#53616e">Historical counts use documented-by dates, not daily observations. The ideal was calculated retrospectively.</text>
 </g></svg>
