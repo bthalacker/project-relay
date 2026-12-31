@@ -91,6 +91,8 @@ Independent dialogue ownership, automatic carries, terminal tail creation and fa
 
 **December 30, 2026:** A supervised disposable continuation passed native reopening and adoption. All seven contributions, complete selected outgoing audio, incoming picture and audio coverage, and source-relative timing were preserved. Duplicate-operation safeguards passed. Three focused checks passed and all five scoped receipts remain valid. Independent operator execution could not be established from the available records; a distinct disposable exercise was prepared. A04 and A02 remain open, A05 remains closed within its supported linked-repeat scope, and ten gates remain open. Subjective listening, full playback, production export and formal customer acceptance remain outstanding. External testing remains closed.
 
+**December 30, 2026, later customer-preparation checkpoint (Mountain Time):** A distinct follow-up exercise was stopped before Relay verification because the initial native assembly had the sources in the wrong order. The stopped assembly was preserved, and the customer procedure now requires individually ordered imports to the timeline with verification after each placement. The prior successful supervised continuation remains valid within its documented technical scope. Independent execution of the new exercise remains pending. All five scoped receipts remain valid; A02 and A04 remain open, A05 remains closed within its supported scope, and ten gates remain open. Playback, production export and formal acceptance remain outstanding. External testing remains closed.
+
 ## Daily updates
 
 - [Daily burndown data](relay-alpha-burndown.csv)
