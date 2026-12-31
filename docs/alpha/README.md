@@ -18,6 +18,7 @@ This expanded historical view selects **21 outcomes** after the fact: ten docume
 | Dec 28 | 11 | 10 |
 | Dec 29 | 11 | 10 |
 | Dec 30 | 11 | 10 |
+| Dec 31 | 11 | 10 |
 
 The dates identify when the evidence is documented or reported, not necessarily when the work was performed. In particular, the December 14 report summarizes evidence through December 13. The dashed historical staircase represents accumulated documented milestones, not a daily progress measurement. December 1 is the chosen start of the retrospective ideal, not an observed backlog count or a date on which this plan was originally adopted. The ideal is a retrospective linear reference over the selected scope to February 1; it must not be interpreted as a contemporaneous schedule. Only elapsed dates appear. The official release schedule and its 11-gate denominator still begin on December 27.
 
@@ -27,20 +28,20 @@ The dates identify when the evidence is documented or reported, not necessarily 
 
 ## Current position
 
-As of December 30, 2026:
+As of December 31, 2026:
 
 | Measure | Value |
 | --- | ---: |
-| Days to target | 33 |
+| Days to target | 32 |
 | Baseline acceptance gates | 11 |
 | Verified closed since baseline | 1 |
 | Remaining | 10 |
-| Linear ideal remaining | 10.08 |
+| Linear ideal remaining | 9.78 |
 | Planned remaining | 11 |
-| Actual minus ideal | -0.08 |
+| Actual minus ideal | +0.22 |
 | Actual minus plan | -1 |
-| Schedule status | Ahead of both references |
-| Required weekly closure pace | 2.12 |
+| Schedule status | Behind linear ideal; ahead of milestone plan |
+| Required weekly closure pace | 2.19 |
 | Forecast | Insufficient observations |
 
 ![Alpha release burndown](relay-alpha-burndown.svg)
@@ -92,6 +93,8 @@ Independent dialogue ownership, automatic carries, terminal tail creation and fa
 **December 30, 2026:** A supervised disposable continuation passed native reopening and adoption. All seven contributions, complete selected outgoing audio, incoming picture and audio coverage, and source-relative timing were preserved. Duplicate-operation safeguards passed. Three focused checks passed and all five scoped receipts remain valid. Independent operator execution could not be established from the available records; a distinct disposable exercise was prepared. A04 and A02 remain open, A05 remains closed within its supported linked-repeat scope, and ten gates remain open. Subjective listening, full playback, production export and formal customer acceptance remain outstanding. External testing remains closed.
 
 **December 30, 2026, later customer-preparation checkpoint (Mountain Time):** A distinct follow-up exercise was stopped before Relay verification because the initial native assembly had the sources in the wrong order. The stopped assembly was preserved, and the customer procedure now requires individually ordered imports to the timeline with verification after each placement. The prior successful supervised continuation remains valid within its documented technical scope. Independent execution of the new exercise remains pending. All five scoped receipts remain valid; A02 and A04 remain open, A05 remains closed within its supported scope, and ten gates remain open. Playback, production export and formal acceptance remain outstanding. External testing remains closed.
+
+**December 31, 2026:** A distinct supervised independent disposable exercise verified terminal repeat removal, full selected audio retention, native reopening and adoption. The continuation append preserved all seven contributions and verified both incoming audio channels throughout the overlap. Final gap closure stopped before dispatch on a native safety check. The held result passed independent engineering audit, a focused correction passed twelve tests, and a separate disposable gap-removal control passed native reopening. Live customer closure, final adoption and qualification reconciliation remain pending. All five scoped publication receipts remain valid. A02 and A04 remain open; A05 remains closed within its supported linked-repeat scope. No additional gate closed. Subjective listening, full playback, production export and formal customer acceptance remain outstanding. External testing remains closed.
 
 ## Daily updates
 
