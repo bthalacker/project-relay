@@ -15,7 +15,9 @@ or a trademark claim.
 
 ## Alpha progress tracker
 
-**Working Alpha target: February 1, 2027, subject to acceptance.** This is a conditional planning target, not an announcement of public availability. External testing remains closed.
+**Internal Alpha target: February 1, 2027. External Beta target: March 1, 2027.** Both are conditional planning targets, not public availability commitments. Alpha is for internal testing and refinement; external testing remains closed pending Beta readiness.
+
+[View the Beta readiness plan](docs/beta/README.md).
 
 [View the live Alpha burndown, acceptance gates and daily progress](docs/alpha/README.md).
 
