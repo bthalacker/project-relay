@@ -100,6 +100,8 @@ Independent dialogue ownership, automatic carries, terminal tail creation and fa
 
 **December 31, 2026, research checkpoint:** Twelve isolated timeline tests passed, including preservation of prior contributions, precise continuation, saved revision checks and rejection of stale and duplicate operations. An injected interruption held further writes; actual process-interruption recovery and independent approval binding remain unqualified. Short synthetic playback and export checks established bounded results only; compressed audio endpoints and physical playback timing remain unqualified. All five existing scoped receipts remain valid. No new release gate closed. External testing remains closed.
 
+**December 31, 2026, integrated engineering checkpoint:** A separate synthetic engineering workflow bound an explicit reviewed decision to execution, preserved all seven contributions, reopened and adopted the result, and independently matched all 888 picture frames and 1,777,776 stereo sample pairs. Five controlled process-interruption cases preserved the accepted parent and either left it unchanged or completed the same authorized revision once; duplicate requests, a competing writer and damaged partial output were blocked. Eight negative approval cases passed. These results are isolated engineering evidence, not independent customer acceptance, production playback or export qualification. The installed customer workflow and selective recovery preserving later unrelated work remain outstanding. All five existing scoped receipts remain valid; A02, A04 and A07 remain open. Ten Alpha gates remain open. External testing remains closed.
+
 ## Daily updates
 
 - [Daily burndown data](relay-alpha-burndown.csv)
