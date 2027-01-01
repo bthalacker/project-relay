@@ -1,6 +1,6 @@
 # Project Relay | Alpha release burndown
 
-**Working target: February 1, 2027.** This is a conditional planning target, not an announced public availability date. Project Relay remains pre-alpha; external testing and downloads are closed.
+**Internal Alpha target: February 1, 2027.** External Beta has a separate conditional target of March 1, 2027. Alpha is for internal testing and refinement. Project Relay remains pre-alpha; external testing and downloads are closed. See the [Beta readiness plan](../beta/README.md). The original Alpha baseline, ideal line, acceptance criteria and observed counts are unchanged.
 
 ## December development history
 
@@ -97,6 +97,8 @@ Independent dialogue ownership, automatic carries, terminal tail creation and fa
 **December 31, 2026:** A distinct supervised independent disposable exercise verified terminal repeat removal, full selected audio retention, native reopening and adoption. The continuation append preserved all seven contributions and verified both incoming audio channels throughout the overlap. Final gap closure stopped before dispatch on a native safety check. The held result passed independent engineering audit, a focused correction passed twelve tests, and a separate disposable gap-removal control passed native reopening. Live customer closure, final adoption and qualification reconciliation remain pending. All five scoped publication receipts remain valid. A02 and A04 remain open; A05 remains closed within its supported linked-repeat scope. No additional gate closed. Subjective listening, full playback, production export and formal customer acceptance remain outstanding. External testing remains closed.
 
 **December 31, 2026, later checkpoint:** A further isolated terminal closure passed native reopening and seven-contribution reconciliation, with duplicate protection verified. The intermittent customer failure condition did not recur in that control, so further customer retries are paused. The held customer result remains preserved. Exploratory synthetic media verification also passed within its limited research scope; it does not qualify production playback, export or customer acceptance. All five scoped receipts remain valid, A02 and A04 remain open, and A05 remains closed within its supported linked-repeat scope. Ten release gates remain open. The conditional Alpha target and external testing restrictions are unchanged.
+
+**December 31, 2026, research checkpoint:** Twelve isolated timeline tests passed, including preservation of prior contributions, precise continuation, saved revision checks and rejection of stale and duplicate operations. An injected interruption held further writes; actual process-interruption recovery and independent approval binding remain unqualified. Short synthetic playback and export checks established bounded results only; compressed audio endpoints and physical playback timing remain unqualified. All five existing scoped receipts remain valid. No new release gate closed. External testing remains closed.
 
 ## Daily updates
 
