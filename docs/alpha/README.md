@@ -19,6 +19,7 @@ This expanded historical view selects **21 outcomes** after the fact: ten docume
 | Dec 29 | 11 | 10 |
 | Dec 30 | 11 | 10 |
 | Dec 31 | 11 | 10 |
+| Jan 1 | 11 | 10 |
 
 The dates identify when the evidence is documented or reported, not necessarily when the work was performed. In particular, the December 14 report summarizes evidence through December 13. The dashed historical staircase represents accumulated documented milestones, not a daily progress measurement. December 1 is the chosen start of the retrospective ideal, not an observed backlog count or a date on which this plan was originally adopted. The ideal is a retrospective linear reference over the selected scope to February 1; it must not be interpreted as a contemporaneous schedule. Only elapsed dates appear. The official release schedule and its 11-gate denominator still begin on December 27.
 
@@ -28,20 +29,20 @@ The dates identify when the evidence is documented or reported, not necessarily 
 
 ## Current position
 
-As of December 31, 2026:
+As of January 1, 2027:
 
 | Measure | Value |
 | --- | ---: |
-| Days to target | 32 |
+| Days to target | 31 |
 | Baseline acceptance gates | 11 |
 | Verified closed since baseline | 1 |
 | Remaining | 10 |
-| Linear ideal remaining | 9.78 |
+| Linear ideal remaining | 9.47 |
 | Planned remaining | 11 |
-| Actual minus ideal | +0.22 |
+| Actual minus ideal | +0.53 |
 | Actual minus plan | -1 |
 | Schedule status | Behind linear ideal; ahead of milestone plan |
-| Required weekly closure pace | 2.19 |
+| Required weekly closure pace | 2.26 |
 | Forecast | Insufficient observations |
 
 ![Alpha release burndown](relay-alpha-burndown.svg)
