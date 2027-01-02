@@ -1,7 +1,7 @@
 id,gate,status,accepted_date,evidence_or_remaining_scope
 "N01","Project creation and reopening","closed","2027-01-01","Bounded engineering: ordered creation, source/stream identity, save/reopen and changed/missing source holds"
 "N02","Persistent preferences","closed","2027-01-01","Bounded engineering: five restart steps, overrides/reset, mandatory safety prompts"
-"N03","Practical media import","open","","Representative MP4/MKV profiles, source correspondence and unsupported input holds"
+"N03","Practical media import","closed","2027-01-02","Bounded paired 1080p H.264 MKV/MP4 profile at 24000/1001 fps, explicitly selected 44.1 kHz stereo AAC input; 320 source frames and 588588 pairs matched, approved trim and reopen verified 240 frames and 441441 pairs; 20 rejection checks passed; full episodes and arbitrary profiles remain unqualified"
 "N04","Exact timeline inspection","open","","Owner operation, exact stills, source/timeline positions and join inspection"
 "N05","Approval and mutation safeguards","closed","2027-01-01","Bounded linked-trim approval, stale/rejected/unapproved/duplicate holds"
 "N06","Interrupted transaction recovery","closed","2027-01-01","Bounded exactly-once recovery after revision publication before adoption"
