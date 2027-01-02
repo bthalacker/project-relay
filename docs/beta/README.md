@@ -1,4 +1,32 @@
-# Project Relay | External Beta readiness plan
+# Project Relay | External Beta readiness
+
+Owner-approved January 1, 2027. Conditional external Beta target: March 1, 2027. Conditional internal Alpha target: February 1, 2027. These are planning targets, not availability promises. External testing and downloads remain closed.
+
+## Approved readiness inventory
+
+Ten gates, zero accepted, ten open at adoption. Independent acceptance is required here rather than in internal Alpha; the internal owner workflow remains required for Alpha. No engineering or owner preview substitutes for independent acceptance.
+
+| Gate | Requirement | Status |
+| --- | --- | --- |
+| B01 | Installation, update, rollback and uninstall | Open |
+| B02 | Distribution rights and dependency/media notices | Open |
+| B03 | Privacy, consent, diagnostics and retention | Open |
+| B04 | Supported media and hardware profile matrix | Open |
+| B05 | Independent onboarding and recovery | Open |
+| B06 | Independent held-out customer workflow and audit | Open |
+| B07 | Blind editorial accuracy and audio safety | Open |
+| B08 | Device playback, delivery and physical synchronization | Open |
+| B09 | Feedback, recovery and support escalation | Open |
+| B10 | External release decision | Open |
+
+[Beta gate register](release-gates.csv) · [Native Alpha tracker](../native-alpha/README.md) · [Historical Alpha tracker](../alpha/README.md)
+
+Progress is tracked separately from Alpha. No reliable Beta forecast is asserted. Begin readiness preparation in parallel; external recruitment and distribution require explicit readiness approval. Preserve held-out references, declared profile and privacy/rights review. No public release is authorized.
+
+## Historical planning record
+
+The six-item preliminary plan below is preserved as historical planning, not an additional acceptance denominator.
+
 
 **Conditional target: March 1, 2027.** Internal Alpha remains targeted for February 1, 2027. These dates are planning targets, not announced availability. External testing and downloads remain closed.
 
