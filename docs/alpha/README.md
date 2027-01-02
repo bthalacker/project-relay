@@ -1,4 +1,6 @@
-# Project Relay | Alpha release burndown
+# Project Relay | Historical Filmora-era Alpha burndown
+
+**Historical tracker frozen January 1, 2027.** The owner-approved [native Alpha register and burndown](../native-alpha/README.md) now govern internal release readiness. Original counts, baseline, ideal line, chart files and adapter-specific evidence remain intact. Earlier references to proposed native criteria reflect the status at the time of those checkpoints.
 
 **Internal Alpha target: February 1, 2027.** External Beta has a separate conditional target of March 1, 2027. Alpha is for internal testing and refinement. Project Relay remains pre-alpha; external testing and downloads are closed. See the [Beta readiness plan](../beta/README.md). The original Alpha baseline, ideal line, acceptance criteria and observed counts are unchanged.
 
@@ -25,9 +27,9 @@ The dates identify when the evidence is documented or reported, not necessarily 
 
 [Historical milestone register](retrospective-milestones.csv) · [December 14 public evidence report](../QA_MILESTONE_2026-12-14.md) · [Retrospective chart generator](render_retrospective.py)
 
-## Official Alpha release tracker
+## Original release tracker (frozen)
 
-## Current position
+## Final historical position
 
 As of January 1, 2027:
 
