@@ -16,11 +16,12 @@ last=known[-1][0]
 W,H,L,R,T,B=960,460,72,55,100,72
 pw,ph=W-L-R,H-T-B
 x=lambda d:L+pw*(d-start).days/max(1,(last-start).days)
-y=lambda n:T+ph*(1-n/10)
+top=max(10, max(n for _,n in known))
+y=lambda n:T+ph*(1-n/top)
 p=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Native Alpha burndown"><title>Native Alpha burndown</title><rect width="100%" height="100%" fill="white"/><g font-family="system-ui,sans-serif" fill="#172a39">',
 '<text x="30" y="35" font-size="24" font-weight="700">Project Relay | Native Alpha burndown</text>',
 f'<text x="30" y="62" font-size="14">Jan 1 baseline | Observed through {last:%b %d, %Y} | Conditional target Feb 1</text>']
-for n in range(0,11,2):
+for n in sorted(set(range(0,top+1,2)) | {top}):
     p.extend([f'<line x1="{L}" y1="{y(n):.2f}" x2="{W-R}" y2="{y(n):.2f}" stroke="#dfe6eb"/>',f'<text x="{L-10}" y="{y(n)+4:.2f}" text-anchor="end" font-size="12">{n}</text>'])
 if last>start:
     p.append(f'<line x1="{x(start):.2f}" y1="{y(10):.2f}" x2="{x(last):.2f}" y2="{y(10*(target-last).days/31):.2f}" stroke="#687783" stroke-dasharray="7 5" stroke-width="2.5"/>')
