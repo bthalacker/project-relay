@@ -4,15 +4,18 @@ Owner-approved January 1, 2027. Conditional internal Alpha target: February 1, 2
 
 ## Current position
 
+As of January 2, 2027 UTC (dated engineering evidence).
+
 | Measure | Value |
 | --- | ---: |
 | Total native acceptance gates | 16 |
 | Accepted at baseline (bounded engineering) | 6 |
-| Open | 10 |
-| Fixed ideal remaining | 10.00 |
-| Actual minus ideal | 0.00 |
-| Days to target | 31 |
-| Required weekly closure pace | 2.26 |
+| Accepted to date | 7 |
+| Open | 9 |
+| Fixed ideal remaining | 9.68 |
+| Actual minus ideal | -0.68 (ahead of ideal) |
+| Days to target | 30 |
+| Required weekly closure pace | 2.10 |
 | Forecast | Insufficient observations |
 
 ![Native Alpha burndown](native-alpha-burndown.svg)
@@ -23,7 +26,7 @@ The baseline is 10 remaining at January 1, with the fixed straight ideal reachin
 | --- | --- | --- |
 | N01 | Project creation and reopening | Accepted, bounded engineering |
 | N02 | Persistent preferences | Accepted, bounded engineering |
-| N03 | Practical media import | Open |
+| N03 | Practical media import | Accepted, bounded paired MKV/MP4 profile |
 | N04 | Exact timeline inspection | Open |
 | N05 | Approval and mutation safeguards | Accepted, bounded engineering |
 | N06 | Interrupted transaction recovery | Accepted, bounded engineering |
@@ -42,7 +45,7 @@ The baseline is 10 remaining at January 1, with the fixed straight ideal reachin
 
 ## Scope and transition
 
-The six accepted engineering gates cover the specific tested creation/reopening, preferences, approval, recovery, append and selective restoration workflows. They do not establish general customer operation, arbitrary recovery, automatic dialogue ownership or production delivery. Reviewed fades, representative media support, exact and independently verified delivery, physical playback, held-out editorial evaluation and rigorous internal owner workflow remain required. Independent external acceptance is a separate [Beta requirement](../beta/README.md). No external release is authorized by this baseline.
+The six baseline engineering gates cover the specific tested creation/reopening, preferences, approval, recovery, append and selective restoration workflows. They do not establish general customer operation, arbitrary recovery, automatic dialogue ownership or production delivery. N03 now covers a bounded representative paired-container import profile; full-episode and arbitrary media support remain unqualified. Reviewed fades, exact and independently verified delivery, physical playback, held-out editorial evaluation and rigorous internal owner workflow remain required. Independent external acceptance is a separate [Beta requirement](../beta/README.md). No external release is authorized by this baseline.
 
 The [original historical Alpha tracker](../alpha/README.md) is frozen at January 1, 2027: one of eleven gates closed within its original supported scope, ten open. Its original observations, fixed ideal and scoped receipts remain unchanged. Different criteria are not combined into one line.
 
@@ -51,3 +54,6 @@ The [original historical Alpha tracker](../alpha/README.md) is frozen at January
 | Date | Accepted | Open | Evidence |
 | --- | ---: | ---: | --- |
 | 2027-01-01 | 6 | 10 | Owner-approved baseline based on reviewed stage 8/9 bounded engineering evidence; remaining criteria open. |
+| 2027-01-02 | 7 | 9 | N03: paired representative MKV/MP4 engineering profile; all 320 source RGB frames and 588,588 stereo pairs matched; approved trim and reopening verified 240 frames and 441,441 pairs, with 20 targeted holds. No general media, production delivery, audio ownership or owner acceptance credit. |
+
+The first lossless render inherited an unwanted chapter track and was preserved; a separate two-stream copy passed exact verification. The renderer now suppresses inherited chapters and metadata. Four exact still inspections took 11.22 seconds in a batch versus 35.64 seconds separately in one paired measurement. The 4,096-frame guard remains; full episodes, physical playback, reviewed independent audio and production delivery remain open. Beta remains 0 of 10 accepted.
