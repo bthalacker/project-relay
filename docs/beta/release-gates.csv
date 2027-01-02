@@ -1,0 +1,11 @@
+id,gate,status,accepted_date
+B01,"Installation, update, rollback and uninstall",open,
+B02,"Distribution rights and dependency/media notices",open,
+B03,"Privacy, consent, diagnostics and retention",open,
+B04,"Supported media and hardware profile matrix",open,
+B05,"Independent onboarding and recovery",open,
+B06,"Independent held-out customer workflow and audit",open,
+B07,"Blind editorial accuracy and audio safety",open,
+B08,"Device playback, delivery and physical synchronization",open,
+B09,"Feedback, recovery and support escalation",open,
+B10,"External release decision",open,
