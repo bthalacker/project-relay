@@ -19,11 +19,15 @@ or a trademark claim.
 
 [View the Beta readiness plan](docs/beta/README.md).
 
-[View the live Alpha burndown, acceptance gates and daily progress](docs/alpha/README.md).
+[View the live native Alpha burndown, acceptance gates and daily progress](docs/native-alpha/README.md).
+
+![Native Alpha burndown](docs/native-alpha/native-alpha-burndown.svg)
+
+[View the frozen historical Filmora-era tracker](docs/alpha/README.md).
 
 ![Alpha milestone history and release burndown](docs/alpha/retrospective-burndown.svg)
 
-The December history is reconstructed from dated milestone evidence. The official 11-gate release tracker begins December 27; no future actual progress is plotted.
+The December history is reconstructed from dated milestone evidence. The original 11-gate tracker is frozen at January 1; the separate owner-approved native register begins January 1 with six bounded engineering gates accepted and ten open. No future actual progress is plotted.
 
 ## The problem
 
